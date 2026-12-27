@@ -83,4 +83,5 @@ talks:
     logo: assets/logos/pyconde-pydata-2026.webp
     logoAlt: "PyConDE & PyData 2026 logo"
     slides: https://pretalx.com/media/pyconde-pydata-2026/submissions/GVHZW9/resources/202604_yIEXBTs.pdf
+    video: https://www.youtube.com/watch?v=xS5xM2ojrH0
 ---
