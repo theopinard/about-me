@@ -16,6 +16,7 @@ talks:
     title: "Data Unit Tests"
     event: "EuroPython"
     year: 2023
+    schedule: "https://ep2023.europython.eu/session/test-your-data-like-you-test-your-code/"
     description: "Applying software engineering testing principles to data pipelines and machine learning systems to improve reliability and reproducibility."
     logo: assets/logos/europython-2023.webp
     logoAlt: "EuroPython 2023 logo"
@@ -42,6 +43,7 @@ talks:
     title: "MLOps in Practice"
     event: "PyConDE & PyData Berlin"
     year: 2023
+    schedule: "https://pretalx.com/pyconde-pydata-berlin-2023/talk/QLCNN9/"
     description: "Practical insights from implementing MLOps best practices in a fast-growing marketplace environment."
     logo: assets/logos/pyconde-pydata.webp
     logoAlt: "PyConDE & PyData Berlin logo"
@@ -51,6 +53,7 @@ talks:
     title: "DDataflow"
     event: "PyConDE & PyData Berlin"
     year: 2024
+    schedule: "https://pretalx.com/pyconde-pydata-2024/talk/8GQLLY/"
     description: "Improving data workflow reliability and developer experience through better orchestration and testing practices."
     logo: assets/logos/pyconde-pydata.webp
     logoAlt: "PyConDE & PyData Berlin logo"
@@ -60,6 +63,7 @@ talks:
     title: "From Trees To Transformers: Adopting Deep Learning for Ranking"
     event: "EuroPython"
     year: 2025
+    schedule: "https://ep2025.europython.eu/session/from-trees-to-transformers-adopting-deep-learning-for-ranking/"
     description: "Designing, training, and evaluating deep learning models for marketplace ranking systems, with real-world experimentation insights."
     logo: assets/logos/europython.webp
     logoAlt: "EuroPython 2025 logo"
